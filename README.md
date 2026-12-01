@@ -180,3 +180,7 @@ Modalidad de aprendizaje interactivo mediante preguntas y un sistema de gamifica
 El manual proporciona una descripción visual de las principales funcionalidades de GeoGo, su navegación y sus modalidades de interacción.
 
 [Consultar manual de usuario en PDF](docs/manual-de-usuario.pdf)
+
+## Uso de inteligencia artificial
+
+[Consultar el registro de asistencia con IA](IA.md)
